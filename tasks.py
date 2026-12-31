@@ -149,7 +149,7 @@ def export_files(include_data):
         with TemporaryDirectory(dir=target.parent) as tmp:
             archive=Path(tmp)/'BookTasks.zip'
             with ZipFile(archive,'w',ZIP_DEFLATED) as z:
-                for filename in ('tasks.py','slogotest1.png','README.md'):
+                for filename in ('tasks.py','slogotest1.png','README.md','Install.cmd','install_book_tasks.py'):
                     z.write(app_dir/filename,filename)
                 if include_data:
                     snapshot=Path(tmp)/'tasks.sqlite'

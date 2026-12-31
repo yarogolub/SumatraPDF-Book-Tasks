@@ -12,14 +12,29 @@ Download the repository using **Code > Download ZIP**. The app runs as a separat
 Installation
 ------------
 
-Extract the ZIP to a new writable folder. Keep tasks.py, slogotest1.png
-and README.md together. If included, tasks.sqlite holds all saved lists,
+1. Open SumatraPDF once, then close all of its windows.
+2. Extract the entire ZIP to a permanent, writable folder such as Documents/BookTasks.
+3. Double-click **Install.cmd** and confirm the folder and settings file. If Python is missing, install Python for Windows with Tcl/Tk and the launcher, then run setup again.
+4. Open a PDF in SumatraPDF and press **Ctrl + Shift + Y** or use **To Do** on the toolbar when available.
+
+Setup uses Python 3.9 or later and installs Pillow with pip if needed. It backs up the SumatraPDF settings beside the original file before adding the shortcut. It leaves an existing Book Tasks shortcut in place. Keep the extracted folder in place. If you already use Book Tasks, back up your lists before updating.
+
+For portable SumatraPDF, choose the settings file beside your portable executable when prompted. If you also have a standard installation, run `python install_book_tasks.py --portable` from the extracted folder to choose the file.
+
+To uninstall, close SumatraPDF and remove only the Book Tasks block from Shortcuts in its settings file. Keep tasks.sqlite if you want to retain your data.
+
+### Manual setup
+
+Keep all extracted files together. If included, tasks.sqlite holds all saved lists,
 notes, folders, book paths and the theme preference. Without that file,
 Book Tasks creates a fresh database. Avoid overwriting an existing database.
 
 Install Python 3.11 with Tcl/Tk and install Pillow using
+
     py -3.11 -m pip install Pillow
+
 Run the following from the extracted folder to test General
+
     py -3.11 tasks.py
 
 In SumatraPDF open Settings > Advanced Options. Add this block inside
@@ -35,6 +50,7 @@ on this computer. Keep "%1" so SumatraPDF passes the open book.
 
 Save the settings. Open a PDF and press Ctrl + Shift + Y.
 To locate pythonw.exe run
+
     py -3.11 -c "import sys,pathlib; print(pathlib.Path(sys.executable).with_name('pythonw.exe'))"
 
 PDFs are separate. Each book list is linked to the full PDF path.
