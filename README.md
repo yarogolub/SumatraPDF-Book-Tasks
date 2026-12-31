@@ -91,3 +91,8 @@ someone who should have access to that information.
 When moving computers, copy the PDFs separately. Keep their full paths
 the same so that Book Tasks can find the corresponding lists.
 
+## Up next
+
+- [ ] **Create tasks from PDF highlights.** Select text in SumatraPDF and choose **Create Annotation → To-do list task** to highlight the passage and add it to the book's list. Hover over the highlight to reveal a checkbox beside it. Checking it completes the task and hides the checkbox. An **Undo** button stays visible for four seconds, with a shrinking ring around the countdown from 4 to 0.
+
+This feature is planned and is not included in the current release.
