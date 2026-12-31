@@ -9,6 +9,17 @@ An unofficial Windows companion for keeping a separate to-do list for each PDF a
 
 Download the repository using **Code > Download ZIP**. The app runs as a separate Python window launched from SumatraPDF.
 
+## Screenshots
+
+With a PDF open, click **To Do** beside the zoom controls or press **Ctrl + Shift + Y** to open that book's list.
+
+[![SumatraPDF toolbar with the To Do button immediately to the right of Zoom In](screenshots/toolbar.png)](screenshots/toolbar.png)
+
+| Theme 1 ? Reading progress | LaTeX ? Sharing and backups |
+| --- | --- |
+| [![Blue and white reading list with Read 1.1 checked off and one of six tasks complete](screenshots/t1.png)](screenshots/t1.png) | [![LaTeX theme with the Files menu open and Save ZIP without personal data highlighted](screenshots/t2.png)](screenshots/t2.png) |
+| Check off sections as you read. **This book** tracks the current PDF, while **General** keeps tasks you can access from any book. | Hover over either ZIP option in **Files** to see what it includes. Share a clean copy or back up your tasks and notes. Neither ZIP includes PDFs. |
+
 Installation
 ------------
 
